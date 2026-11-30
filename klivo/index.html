@@ -62,8 +62,9 @@
   <!-- ═══ FUENTES (sin @import bloqueante) ═══ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1792799888905-8696bd32a11a?auto=format&fit=crop&w=1800&q=72" fetchpriority="high" />
+  <link rel="stylesheet" href="css/site.css" />
 
   <!-- ═══ DATOS ESTRUCTURADOS (Schema.org) ═══ -->
   <script type="application/ld+json">
@@ -154,15 +155,12 @@
     })(window, document, "clarity", "script", "zfvhgxj5mr");
   </script>
 </head>
-
 <body>
   <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5B3HBLJW"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5B3HBLJW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#servicios">Saltar al contenido</a>
 
-
-<!-- SVG SPRITES (hidden) ──────────────────────────────────── -->
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
   <!-- KLIVO mark -->
   <symbol id="ico-logo" viewBox="0 0 64 64">
@@ -265,101 +263,57 @@
   <symbol id="ico-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
   </symbol>
+
+  <symbol id="ico-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/><path d="M9 3.5L12 6l3-2.5M9 20.5l3-2.5 3 2.5M3.5 9L6 12l-2.5 3M20.5 9L18 12l2.5 3"/></symbol>
+  <symbol id="ico-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 11v2"/><path d="M11 9l-2 3h4l-2 3"/></symbol>
+  <symbol id="ico-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 14l4-4"/><path d="M3.3 17a10 10 0 1 1 17.4 0"/></symbol>
+  <symbol id="ico-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></symbol>
+  <symbol id="ico-ground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v9M5 12h14M7.5 16h9M10 20h4"/></symbol>
+  <symbol id="ico-thermo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V4a2 2 0 1 0-4 0v10.8a4 4 0 1 0 4 0z"/></symbol>
+  <symbol id="ico-check2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
 </svg>
 
-<!-- ══════════════════════════════════════════════════
-     NAVBAR
-══════════════════════════════════════════════════ -->
-<nav id="navbar">
+<nav id="navbar" aria-label="Principal">
   <div class="nav-inner">
     <a href="#hero" class="brand" aria-label="KLIVO, ir al inicio">
       <svg class="brand-mark" aria-hidden="true"><use href="#ico-logo"/></svg>
-      <span class="brand-text">
-        <span class="brand-name">KLIVO</span>
-        <span class="brand-tag">Clima · Electricidad · Solar</span>
-      </span>
+      <span class="brand-text"><span class="brand-name">KLIVO</span><span class="brand-tag">Clima · Electricidad · Solar</span></span>
     </a>
     <div class="nav-links">
-      <a href="#servicios">Servicios</a>
-      <a href="#solar">Energía Solar</a>
-      <a href="#estudios">Estudios</a>
-      <a href="#faq">Preguntas</a>
-      <a href="#contacto">Contacto</a>
-      <a href="#cotizar" class="btn btn-accent btn-sm">Cotizar Gratis</a>
+      <a href="#servicios">Servicios</a><a href="#aire">Aire acondicionado</a><a href="#solar">Energía solar</a><a href="#estudios">Estudios</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
     </div>
-    <button type="button" class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mob-menu">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+50493414288" aria-label="Llamar al +504 9341-4288"><svg aria-hidden="true"><use href="#ico-phone"/></svg><span>9341-4288</span></a>
+      <a href="#cotizar" class="btn btn-accent btn-sm">Cotizar gratis</a>
+      <button type="button" class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mob-menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
   <div class="nav-mobile" id="mob-menu">
-    <a href="#servicios">Servicios</a>
-    <a href="#reparacion">Reparación</a>
-    <a href="#instalacion">Instalación</a>
-    <a href="#solar">Energía Solar</a>
-    <a href="#estudios">Estudios Eléctricos</a>
-    <a href="#faq">Preguntas frecuentes</a>
-    <a href="#contacto">Contacto</a>
-    <a href="privacidad.html">Política de privacidad</a>
-    <a href="terminos.html">Términos y condiciones</a>
-    <a href="#cotizar" class="nav-mobile-cta">Cotizar Gratis</a>
+    <a href="#servicios">Servicios</a><a href="#aire">Aire acondicionado</a><a href="#solar">Energía solar</a><a href="#estudios">Estudios</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
+    <a href="#cotizar" class="nav-mobile-cta">Cotizar gratis</a>
   </div>
 </nav>
 
-<!-- ══════════════════════════════════════════════════
-     HERO
-══════════════════════════════════════════════════ -->
+<main>
 <section id="hero">
-  <!-- Parallax layers -->
-  <div class="hero-layer hero-layer-1" id="hl1"></div>
-  <div class="hero-layer hero-layer-2" id="hl2"></div>
-  <div class="hero-layer hero-layer-3" id="hl3"></div>
-
-  <div class="container">
-    <div class="hero-content">
-
-      <!-- Left -->
-      <div class="hero-left">
-        <div class="hero-eyebrow">
-          <div class="hero-eyebrow-dot"></div>
-          <span class="hero-eyebrow-text">Solución &amp; Confianza · Toda Honduras</span>
-        </div>
-        <h1 class="hero-title">
-          <span class="accent">Aire Acondicionado</span>,<br>
-          Electricidad y<br>
-          <span class="accent-sun">Energía Solar</span> <span class="nowrap">en Honduras</span>
-        </h1>
-        <p class="hero-sub">
-          Instalación y mantenimiento de aire acondicionado, reparaciones y estudios eléctricos, paneles solares para tu casa y sistemas de respaldo para negocios e industrias en toda Honduras.
-        </p>
-        <div class="hero-ctas">
-          <a href="#cotizar" class="btn btn-accent">
-            Solicitar Cotización
-            <svg width="16" height="16"><use href="#ico-arr"/></svg>
-          </a>
-          <a href="#servicios" class="btn btn-ghost">Ver Servicios</a>
-        </div>
-
-        <ul class="hero-metrics">
-          <li class="hm-item">
-            <div class="hm-num">Gratis</div>
-            <div class="hm-label">Cotización sin compromiso</div>
-          </li>
-          <li class="hm-item">
-            <div class="hm-num">L – S</div>
-            <div class="hm-label">7:00 AM a 6:00 PM</div>
-          </li>
-          <li class="hm-item">
-            <div class="hm-num">Garantía</div>
-            <div class="hm-label">En todos los trabajos</div>
-          </li>
-        </ul>
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1792799888905-8696bd32a11a?auto=format&fit=crop&w=1800&q=72')" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <span class="hero-eyebrow"><span class="dot"></span>Solución &amp; Confianza · Toda Honduras</span>
+      <h1>Aire acondicionado, electricidad y <span class="sun">energía solar</span> en Honduras</h1>
+      <p class="hero-sub">Instalamos y reparamos aires acondicionados, resolvemos fallas eléctricas, hacemos estudios eléctricos e instalamos paneles solares y sistemas de respaldo para casas, negocios e industrias.</p>
+      <div class="hero-ctas">
+        <a href="#cotizar" class="btn btn-accent btn-lg">Cotizar gratis <svg aria-hidden="true"><use href="#ico-arr"/></svg></a>
+        <a href="https://wa.me/50493414288?text=%C2%A1Hola%20KLIVO%21%20Quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." class="btn btn-glass btn-lg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg> WhatsApp</a>
       </div>
-
-      <!-- Right — cotizador funcional -->
-      <div class="hero-quote">
-        <span class="hq-label">3 pasos · menos de 1 minuto · sin compromiso</span>
-        <h2 class="hq-title">Solicita tu <span>Cotización Gratis</span></h2>
-
+      <ul class="hero-trust">
+        <li><svg aria-hidden="true"><use href="#ico-check2"/></svg>Cotización gratis</li>
+        <li><svg aria-hidden="true"><use href="#ico-check2"/></svg>Trabajos con garantía</li>
+        <li><svg aria-hidden="true"><use href="#ico-check2"/></svg>Lunes a sábado, 7 a. m. – 6 p. m.</li>
+      </ul>
+    </div>
+    <div class="hero-quote">
+      <div class="hq-head"><span>3 pasos · menos de 1 minuto</span><strong>Solicita tu cotización gratis</strong></div>
         <div class="form-card" id="cotizar">
 
           <!-- Indicador de pasos -->
@@ -515,732 +469,211 @@
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     SERVICIOS
-══════════════════════════════════════════════════ -->
-<section id="servicios">
+<section class="facts" aria-label="Resumen">
+  <div class="container facts-inner">
+    <p class="answer"><strong>KLIVO</strong> es una marca hondureña de <strong>Grupo Saneri S. de R.L.</strong> que instala y da mantenimiento a aires acondicionados, repara instalaciones eléctricas, realiza estudios eléctricos e instala sistemas solares y de respaldo con baterías en toda Honduras. La cotización es gratis por WhatsApp al +504 9341-4288.</p>
+    <ul class="facts-list">
+      <li><span><svg aria-hidden="true"><use href="#ico-price"/></svg></span><div><strong>Cotización gratis</strong><small>Sin compromiso</small></div></li>
+      <li><span><svg aria-hidden="true"><use href="#ico-shield"/></svg></span><div><strong>Garantía</strong><small>En todos los trabajos</small></div></li>
+      <li><span><svg aria-hidden="true"><use href="#ico-pin"/></svg></span><div><strong>Toda Honduras</strong><small>Casa, comercio e industria</small></div></li>
+      <li><span><svg aria-hidden="true"><use href="#ico-clock"/></svg></span><div><strong>Lunes a sábado</strong><small>7:00 a. m. – 6:00 p. m.</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="servicios" class="section">
   <div class="container">
-    <div class="services-head reveal">
-      <div>
-        <span class="label">Lo que hacemos</span>
-        <h2 class="section-title">Nuestros <span>Servicios</span> en Honduras</h2>
-        <p class="section-desc">Cinco servicios para hogares, comercios e industrias en todo el país. Elige el tuyo y cotiza gratis en menos de un minuto.</p>
-      </div>
-      <a href="#cotizar" class="btn btn-primary" style="flex-shrink:0;">Cotizar</a>
+    <div class="sh sh--center reveal"><span class="eyebrow">Lo que hacemos</span><h2>Cinco servicios, <span>un solo equipo</span></h2><p>Para hogares, comercios e industrias. Elige el tuyo y cotiza en menos de un minuto.</p></div>
+    <div class="scards"><article class="scard reveal">
+  <div class="scard__img"><img src="assets/img/ac-mantenimiento.webp" alt="Aire acondicionado en Honduras" width="800" height="600" loading="lazy" decoding="async"><span class="scard__ico"><svg aria-hidden="true"><use href="#ico-ac"/></svg></span></div>
+  <div class="scard__body"><h3>Aire acondicionado</h3><p>Instalación, mantenimiento y reparación de aires en casas y negocios para que enfríen bien, duren más y consuman menos.</p><ul class="tags"><li>Mini split</li><li>Piso techo</li><li>Cassette</li></ul>
+  <button type="button" class="link-cta" data-quote="ac">Cotizar aire acondicionado <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
+</article><article class="scard reveal">
+  <div class="scard__img"><img src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=900&q=72" alt="Reparaciones eléctricas en Honduras" width="800" height="600" loading="lazy" decoding="async"><span class="scard__ico"><svg aria-hidden="true"><use href="#ico-bolt"/></svg></span></div>
+  <div class="scard__body"><h3>Reparaciones eléctricas</h3><p>Breakers que se disparan, tomas sin energía, cortocircuitos o centros de carga dañados: encontramos la falla y la reparamos con seguridad.</p><ul class="tags"><li>Centro de carga</li><li>Breakers</li><li>110V / 220V</li></ul>
+  <button type="button" class="link-cta" data-quote="elec">Cotizar reparación <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
+</article><article class="scard reveal">
+  <div class="scard__img"><img src="https://images.unsplash.com/photo-1553873002-785d775854c9?auto=format&fit=crop&w=900&q=72" alt="Estudios eléctricos en Honduras" width="800" height="600" loading="lazy" decoding="async"><span class="scard__ico"><svg aria-hidden="true"><use href="#ico-chart"/></svg></span></div>
+  <div class="scard__body"><h3>Estudios eléctricos</h3><p>Carga y demanda, calidad de energía, factor de potencia y termografía, con un informe claro de lo que hay que corregir.</p><ul class="tags"><li>Factor de potencia</li><li>Termografía</li><li>Puesta a tierra</li></ul>
+  <button type="button" class="link-cta" data-quote="estudio">Cotizar estudio <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
+</article><article class="scard reveal scard--sun">
+  <div class="scard__img"><img src="assets/img/solar-casa-techo.webp" alt="Solar para casa en Honduras" width="800" height="600" loading="lazy" decoding="async"><span class="scard__ico"><svg aria-hidden="true"><use href="#ico-sun"/></svg></span></div>
+  <div class="scard__body"><h3>Solar para casa</h3><p>Paneles solares para bajar tu factura de luz y, con baterías, mantener tu casa encendida durante los apagones.</p><ul class="tags"><li>Conectado a red</li><li>Híbrido</li><li>Baterías de litio</li></ul>
+  <button type="button" class="link-cta" data-quote="solar">Cotizar sistema solar <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
+</article><article class="scard reveal scard--deep">
+  <div class="scard__img"><img src="assets/img/respaldo-baterias-gabinete.webp" alt="Respaldo para negocios en Honduras" width="800" height="600" loading="lazy" decoding="async"><span class="scard__ico"><svg aria-hidden="true"><use href="#ico-factory"/></svg></span></div>
+  <div class="scard__body"><h3>Respaldo para negocios</h3><p>Baterías, inversores híbridos, transferencias y paneles para que tu negocio siga operando cuando se va la luz.</p><ul class="tags"><li>Baterías de litio</li><li>Inversores</li><li>Solar en naves</li></ul>
+  <button type="button" class="link-cta" data-quote="respaldo">Cotizar respaldo <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
+</article><article class="scard scard--help reveal">
+  <div class="scard__body"><span class="scard__ico scard__ico--lg"><svg aria-hidden="true"><use href="#ico-search"/></svg></span>
+  <h3>¿No sabes cuál necesitas?</h3><p>Cuéntanos qué está pasando, mándanos una foto del equipo o del tablero y te orientamos gratis.</p>
+  <a class="btn btn-wa" href="https://wa.me/50493414288?text=%C2%A1Hola%20KLIVO%21%20No%20estoy%20seguro%20de%20qu%C3%A9%20servicio%20necesito%2C%20%C2%BFme%20pueden%20orientar%3F" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg> Escribir por WhatsApp</a></div>
+</article></div>
+  </div>
+</section>
+
+<section id="aire" class="section section--ice">
+  <div class="container split">
+    <div class="media-stack reveal">
+      <img class="ms-main" src="assets/img/ac-carga-refrigerante.webp" alt="Técnico midiendo presiones de un aire acondicionado" width="800" height="600" loading="lazy">
+      <img class="ms-small" src="assets/img/ac-mantenimiento-preventivo.webp" alt="Mantenimiento preventivo de aire acondicionado" width="800" height="600" loading="lazy">
+      <div class="ms-badge"><span><svg aria-hidden="true"><use href="#ico-search"/></svg></span><div><strong>Diagnóstico profesional</strong><small>Antes de cambiar cualquier pieza</small></div></div>
     </div>
-
-    <div class="services-grid">
-
-      <article class="svc-card has-img reveal d1" id="svc-aire">
-        <figure class="svc-media">
-          <img src="assets/img/ac-mantenimiento.webp" width="800" height="600" loading="lazy" decoding="async"
-               alt="Técnico revisando la unidad condensadora de un aire acondicionado durante un mantenimiento" />
-          <figcaption>Imagen de referencia</figcaption>
-        </figure>
-        <div class="svc-body">
-          <div class="svc-icon"><svg style="color:var(--blue)" aria-hidden="true"><use href="#ico-ac"/></svg></div>
-          <h3 class="svc-title">Aire Acondicionado: Instalación y Mantenimiento</h3>
-          <p class="svc-desc">Instalamos, damos mantenimiento y reparamos aires acondicionados en casas y negocios para que enfríen bien, duren más y consuman menos energía.</p>
-          <div class="svc-tags">
-            <span class="svc-tag">Instalación</span>
-            <span class="svc-tag">Mantenimiento</span>
-            <span class="svc-tag">Reparación</span>
-            <span class="svc-tag">Mini Split</span>
-            <span class="svc-tag">Piso techo</span>
-            <span class="svc-tag">Cassette</span>
-          </div>
-          <button type="button" class="svc-cta" data-quote="ac">Cotizar aire acondicionado <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg></button>
-        </div>
-      </article>
-
-      <article class="svc-card has-img reveal d2" id="svc-electrico">
-        <figure class="svc-media">
-          <img src="assets/img/electrico-reparacion.svg" width="800" height="600" loading="lazy" decoding="async"
-               alt="Ilustración de un centro de carga con breakers y un multímetro midiendo voltaje" />
-          <figcaption>Ilustración</figcaption>
-        </figure>
-        <div class="svc-body">
-          <div class="svc-icon"><svg style="color:var(--blue)" aria-hidden="true"><use href="#ico-bolt"/></svg></div>
-          <h3 class="svc-title">Reparaciones Eléctricas</h3>
-          <p class="svc-desc">Breakers que se disparan, tomacorrientes sin energía, cortocircuitos o un centro de carga dañado: encontramos la falla y la reparamos de forma segura.</p>
-          <div class="svc-tags">
-            <span class="svc-tag">Centro de carga</span>
-            <span class="svc-tag">Breakers</span>
-            <span class="svc-tag">Tomas 110V / 220V</span>
-            <span class="svc-tag">Iluminación</span>
-          </div>
-          <button type="button" class="svc-cta" data-quote="elec">Cotizar reparación <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg></button>
-        </div>
-      </article>
-
-      <article class="svc-card has-img reveal d3" id="svc-estudios">
-        <figure class="svc-media">
-          <img src="assets/img/estudio-electrico.svg" width="800" height="600" loading="lazy" decoding="async"
-               alt="Ilustración de un estudio eléctrico: termografía de un tablero, gráfica de calidad de energía y factor de potencia" />
-          <figcaption>Ilustración</figcaption>
-        </figure>
-        <div class="svc-body">
-          <div class="svc-icon"><svg style="color:var(--blue)" aria-hidden="true"><use href="#ico-chart"/></svg></div>
-          <h3 class="svc-title">Estudios Eléctricos</h3>
-          <p class="svc-desc">Medimos carga, calidad de energía, factor de potencia y puntos calientes, y te entregamos un informe claro con lo que hay que corregir.</p>
-          <div class="svc-tags">
-            <span class="svc-tag">Carga y demanda</span>
-            <span class="svc-tag">Factor de potencia</span>
-            <span class="svc-tag">Termografía</span>
-            <span class="svc-tag">Puesta a tierra</span>
-          </div>
-          <button type="button" class="svc-cta" data-quote="estudio">Cotizar estudio <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg></button>
-        </div>
-      </article>
-
-      <article class="svc-card has-img solar reveal d1" id="svc-solar-casa">
-        <figure class="svc-media">
-          <img src="assets/img/solar-casa-techo.webp" width="800" height="600" loading="lazy" decoding="async"
-               alt="Casa con paneles solares instalados sobre techo de lámina" />
-          <figcaption>Imagen de referencia</figcaption>
-        </figure>
-        <div class="svc-body">
-          <div class="svc-icon"><svg aria-hidden="true"><use href="#ico-sun"/></svg></div>
-          <h3 class="svc-title">Sistemas Solares para Casa</h3>
-          <p class="svc-desc">Paneles solares para bajar tu factura de luz y, con baterías, mantener tu casa encendida durante los apagones.</p>
-          <div class="svc-tags">
-            <span class="svc-tag">Conectado a la red</span>
-            <span class="svc-tag">Híbrido</span>
-            <span class="svc-tag">Baterías de litio</span>
-          </div>
-          <button type="button" class="svc-cta" data-quote="solar">Cotizar sistema solar <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg></button>
-        </div>
-      </article>
-
-      <article class="svc-card has-img deep reveal d2" id="svc-respaldo">
-        <figure class="svc-media">
-          <img src="assets/img/respaldo-baterias-gabinete.webp" width="800" height="600" loading="lazy" decoding="async"
-               alt="Gabinete de baterías de litio para respaldo de energía en un negocio" />
-          <figcaption>Imagen de referencia</figcaption>
-        </figure>
-        <div class="svc-body">
-          <div class="svc-icon"><svg aria-hidden="true"><use href="#ico-factory"/></svg></div>
-          <h3 class="svc-title">Sistemas de Respaldo Comercial e Industrial</h3>
-          <p class="svc-desc">Baterías, inversores híbridos, transferencias y paneles solares para que tu negocio siga operando cuando se va la luz y pague menos energía.</p>
-          <div class="svc-tags">
-            <span class="svc-tag">Baterías de litio</span>
-            <span class="svc-tag">Inversores híbridos</span>
-            <span class="svc-tag">Transferencias</span>
-            <span class="svc-tag">Solar en naves</span>
-          </div>
-          <button type="button" class="svc-cta" data-quote="respaldo">Cotizar respaldo <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg></button>
-        </div>
-      </article>
-
-      <div class="svc-card dark reveal d3">
-        <div class="svc-icon">
-          <svg style="color:var(--sky)" aria-hidden="true"><use href="#ico-phone"/></svg>
-        </div>
-        <h3 class="svc-title">¿No sabes cuál necesitas?</h3>
-        <div class="svc-desc">Escríbenos, cuéntanos qué pasa y te orientamos gratis y sin compromiso.</div>
-        <button type="button" class="btn btn-wa" style="align-self:center; margin-top:8px;" data-wa data-wa-msg="¡Hola! No estoy seguro de qué servicio necesito. ¿Me pueden orientar?">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-wa"/></svg>
-          Escribir por WhatsApp
-        </button>
-      </div>
-
+    <div class="reveal">
+      <span class="eyebrow">Aire acondicionado</span>
+      <h2>Reparación e instalación <span>sin adivinar</span></h2>
+      <p class="lead">Encontramos la falla exacta con equipos de diagnóstico y te damos un presupuesto claro antes de intervenir.</p>
+      <ol class="numlist"><li><strong>Diagnóstico de fallas</strong><span>Medición de presiones, análisis eléctrico y revisión de tarjetas para encontrar la causa exacta.</span></li><li><strong>Carga de refrigerante</strong><span>Recarga de gas R-410A, R-32 y R-22 con manómetros y balanza de precisión.</span></li><li><strong>Detección y reparación de fugas</strong><span>Localización con detector electrónico y reparación permanente del punto de fuga.</span></li><li><strong>Cambio de compresor y tubería</strong><span>Sustitución de compresor y líneas de refrigerante con repuestos de calidad.</span></li><li><strong>Capacitores y componentes</strong><span>Reemplazo de capacitores, relés, tarjetas electrónicas y componentes críticos.</span></li></ol>
+      <div class="install-types"><span class="it-label">Instalamos</span><span class="pill">Mini split</span><span class="pill">Piso techo</span><span class="pill">Cassette</span><span class="pill">VRF / VRV</span><span class="pill">Paquete / rooftop</span></div>
+      <div class="btn-row"><button type="button" class="btn btn-primary" data-quote="ac">Cotizar aire acondicionado <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     REPARACIÓN
-══════════════════════════════════════════════════ -->
-<section id="reparacion">
+<section id="electricidad" class="section">
   <div class="container">
-    <div class="repairs-grid">
-
-      <div class="reveal-left">
-        <span class="label">Reparación</span>
-        <h2 class="section-title">Diagnóstico y <span>Reparación</span> Especializada</h2>
-        <p class="section-desc">Identificamos y solucionamos cualquier falla con equipos de diagnóstico profesional y repuestos de calidad.</p>
-
-        <div class="repairs-list">
-          <div class="rep-item">
-            <div class="rep-num">01</div>
-            <div>
-              <h3 class="rep-title">Cambio de Tubería</h3>
-              <div class="rep-desc">Reemplazo de líneas de refrigerante dañadas para restablecer la eficiencia del sistema.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">02</div>
-            <div>
-              <h3 class="rep-title">Cambio de Compresor</h3>
-              <div class="rep-desc">Sustitución del compresor con repuestos originales o de alta compatibilidad.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">03</div>
-            <div>
-              <h3 class="rep-title">Carga de Refrigerante</h3>
-              <div class="rep-desc">Recarga de gas R-410A, R-32 y R-22 (equipos antiguos) con manómetros y balanza de precisión.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">04</div>
-            <div>
-              <h3 class="rep-title">Detección y Reparación de Fugas de Gas</h3>
-              <div class="rep-desc">Localización precisa con detector electrónico y reparación permanente del punto de fuga.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">05</div>
-            <div>
-              <h3 class="rep-title">Cambio de Capacitor y Componentes Eléctricos</h3>
-              <div class="rep-desc">Reemplazo de capacitores, relés, tarjetas electrónicas y otros componentes críticos.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Visual block -->
-      <div class="repair-block reveal-right">
-        <div class="rb-icon">
-          <svg style="color:var(--sky)"><use href="#ico-search"/></svg>
-        </div>
-        <h3 class="rb-title">Diagnóstico Profesional</h3>
-        <div class="rb-sub">Usamos equipos especializados para identificar el problema exacto antes de cualquier intervención. Presupuesto sin compromiso.</div>
-        <div class="rb-checks">
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Medición de presiones de refrigerante
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Análisis eléctrico con multímetro digital
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Detección de fugas por ultrasonido
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Revisión de tarjetas electrónicas
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Garantía en todos los trabajos realizados
-          </div>
-        </div>
-        <a href="#cotizar" class="btn btn-accent" style="margin-top:28px;">
-          Solicitar Diagnóstico
-          <svg width="14" height="14"><use href="#ico-arr"/></svg>
-        </a>
-      </div>
-
+    <div class="sh reveal"><span class="eyebrow">Electricidad</span><h2>Instalaciones eléctricas <span>seguras</span></h2><p>Para el hogar y para negocios, con materiales de calidad y protecciones adecuadas.</p></div>
+    <div class="ecards">
+      <article class="ecard reveal"><div class="ecard__img"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=72" alt="Electricista trabajando en una instalación residencial" width="900" height="600" loading="lazy"></div>
+        <div class="ecard__body"><span class="eyebrow">Residencial</span><h3>Para tu casa</h3><ul class="checks"><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Centro de carga (panel) y breakers</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Tomacorrientes 110V y 220V</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Iluminación interior y exterior</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Reparación de cortocircuitos y fallas</span></li></ul>
+        <button type="button" class="link-cta" data-quote="elec">Cotizar reparación <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div></article>
+      <article class="ecard reveal"><div class="ecard__img"><img src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=900&q=72" alt="Tablero eléctrico comercial con breakers" width="900" height="600" loading="lazy"></div>
+        <div class="ecard__body"><span class="eyebrow">Comercial</span><h3>Para negocios y empresas</h3><ul class="checks"><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Tomacorrientes industriales</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Iluminación comercial</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Centros de carga trifásicos</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Transferencias automáticas y manuales</span></li></ul>
+        <button type="button" class="link-cta" data-quote="elec">Cotizar instalación <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div></article>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     INSTALACIÓN
-══════════════════════════════════════════════════ -->
-<section id="instalacion">
-  <div class="inst-bg-grid"></div>
+<section id="solar" class="section section--sun">
   <div class="container">
-
-    <div class="inst-header reveal">
-      <div>
-        <span class="label">Instalación</span>
-        <h2 class="section-title light">Instalación <span>Profesional</span></h2>
-        <p class="section-desc light">Ejecutamos instalaciones completas con los más altos estándares técnicos y de seguridad.</p>
-      </div>
-      <a href="#cotizar" class="btn btn-accent" style="flex-shrink:0;">Pedir Cotización</a>
-    </div>
-
-    <div class="inst-grid">
-
-      <!-- AC types -->
-      <div class="inst-card reveal d1">
-        <div class="inst-card-head">
-          <div class="inst-icon">
-            <svg style="color:var(--sky)"><use href="#ico-ac"/></svg>
-          </div>
-          <div>
-            <h3 class="inst-card-title">Aire Acondicionado</h3>
-            <div class="inst-card-sub">Todo tipo de sistema</div>
-          </div>
-        </div>
-        <div class="inst-items">
-          <div class="inst-item"><span class="inst-item-n">01</span> Mini Split (pared)</div>
-          <div class="inst-item"><span class="inst-item-n">02</span> Piso Techo</div>
-          <div class="inst-item"><span class="inst-item-n">03</span> Cassette (cielo raso)</div>
-          <div class="inst-item"><span class="inst-item-n">04</span> Sistema VRF / VRV</div>
-          <div class="inst-item"><span class="inst-item-n">05</span> Paquete / Rooftop</div>
-        </div>
-      </div>
-
-      <!-- Residential -->
-      <div class="inst-card reveal d2">
-        <div class="inst-card-head">
-          <div class="inst-icon">
-            <svg style="color:var(--sky)"><use href="#ico-home"/></svg>
-          </div>
-          <div>
-            <h3 class="inst-card-title">Eléctrico Residencial</h3>
-            <div class="inst-card-sub">Para el hogar</div>
-          </div>
-        </div>
-        <div class="inst-items">
-          <div class="inst-item"><span class="inst-item-n">01</span> Centro de carga (panel)</div>
-          <div class="inst-item"><span class="inst-item-n">02</span> Tomacorrientes 110V</div>
-          <div class="inst-item"><span class="inst-item-n">03</span> Tomacorrientes 220V</div>
-          <div class="inst-item"><span class="inst-item-n">04</span> Iluminación interior / exterior</div>
-        </div>
-      </div>
-
-      <!-- Commercial full width -->
-      <div class="inst-card full reveal">
-        <div class="inst-card-head">
-          <div class="inst-icon">
-            <svg style="color:var(--sky)"><use href="#ico-building"/></svg>
-          </div>
-          <div>
-            <h3 class="inst-card-title">Eléctrico Comercial</h3>
-            <div class="inst-card-sub">Para negocios y empresas</div>
-          </div>
-        </div>
-        <div class="inst-items">
-          <div class="inst-item"><span class="inst-item-n">01</span> Tomacorrientes industriales</div>
-          <div class="inst-item"><span class="inst-item-n">02</span> Iluminación comercial</div>
-          <div class="inst-item"><span class="inst-item-n">03</span> Centro de carga trifásico</div>
-          <div class="inst-item"><span class="inst-item-n">04</span> Transfer automático / manual</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════
-     ENERGÍA SOLAR (FOTOVOLTAICA)
-══════════════════════════════════════════════════ -->
-<section id="solar">
-  <div class="container">
-    <div class="solar-head reveal">
-      <div>
-        <span class="label label-sun">Energía solar</span>
-        <h2 class="section-title">Sistemas <span class="sun">Fotovoltaicos</span> para hogar e industria</h2>
-        <p class="section-desc">Diseñamos e instalamos sistemas de paneles solares a la medida de tu consumo, para que pagues menos energía desde el primer mes.</p>
-      </div>
-      <button type="button" class="btn btn-sun" data-wa data-wa-msg="¡Hola! Quiero cotizar un sistema de paneles solares. ¿Qué información necesitan?">
-        Cotizar Sistema Solar
-        <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg>
-      </button>
-    </div>
-
+    <div class="sh-row"><div class="sh reveal"><span class="eyebrow">Energía solar</span><h2>Paga menos luz y <span class="sun">olvídate de los apagones</span></h2><p>Diseñamos e instalamos sistemas solares a la medida de tu consumo, para hogares, comercios e industrias.</p></div>
+      <button type="button" class="btn btn-sun reveal" data-quote="solar">Cotizar sistema solar <svg aria-hidden="true"><use href="#ico-arr"/></svg></button></div>
     <div class="solar-grid">
-      <div class="solar-card reveal d1">
-        <figure class="solar-media">
-          <img src="assets/img/solar-casa-techo.webp" width="800" height="600" loading="lazy" decoding="async" alt="Sistema solar residencial instalado en techo de lámina de una casa" />
-          <figcaption>Imagen de referencia</figcaption>
-        </figure>
-        <div class="solar-card-head">
-          <div class="solar-icon"><svg aria-hidden="true"><use href="#ico-home"/></svg></div>
-          <div>
-            <h3 class="solar-card-title">Solar Residencial</h3>
-            <div class="solar-card-sub">Casas, residenciales y quintas</div>
-          </div>
-        </div>
-        <ul class="solar-list">
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span><strong>Conectado a la red:</strong> el sistema más económico para bajar tu factura.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span><strong>Híbrido con baterías:</strong> ahorro y respaldo durante los apagones.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span><strong>Aislado (off-grid):</strong> energía donde no llega la red.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span>Limpieza y mantenimiento de paneles e inversores.</span></li>
-        </ul>
-      </div>
-
-      <div class="solar-card industrial reveal d2">
-        <figure class="solar-media">
-          <img src="assets/img/solar-industrial-nave.webp" width="800" height="600" loading="lazy" decoding="async" alt="Paneles solares instalados en el techo de una nave industrial" />
-          <figcaption>Imagen de referencia</figcaption>
-        </figure>
-        <div class="solar-card-head">
-          <div class="solar-icon"><svg aria-hidden="true"><use href="#ico-factory"/></svg></div>
-          <div>
-            <h3 class="solar-card-title">Solar Comercial e Industrial</h3>
-            <div class="solar-card-sub">Negocios, bodegas, naves y fábricas</div>
-          </div>
-        </div>
-        <ul class="solar-list">
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span>Sistemas de mediana y gran escala en techos de naves y bodegas.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span>Diseño según tu curva de consumo para reducir el costo de energía y la demanda.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span><strong>Respaldo con baterías:</strong> tu operación sigue funcionando en los apagones.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span>Integración con tableros, transferencias y plantas existentes.</span></li>
-          <li><svg aria-hidden="true"><use href="#ico-check"/></svg><span>Monitoreo de producción y mantenimiento preventivo.</span></li>
-        </ul>
-      </div>
+      <article class="sol reveal"><img src="assets/img/solar-casa-techo.webp" alt="Paneles solares en techo residencial" width="800" height="600" loading="lazy">
+        <div class="sol__body"><span class="eyebrow">Residencial</span><h3>Solar para casa</h3><ul class="checks"><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span><b>Conectado a la red:</b> la opción más económica para bajar tu factura</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span><b>Híbrido con baterías:</b> ahorro y respaldo en apagones</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span><b>Aislado:</b> energía donde no llega la red</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Limpieza y mantenimiento de paneles e inversores</span></li></ul></div></article>
+      <article class="sol reveal"><img src="assets/img/solar-industrial-nave.webp" alt="Sistema solar en techo de nave industrial" width="800" height="600" loading="lazy">
+        <div class="sol__body"><span class="eyebrow">Comercial e industrial</span><h3>Solar y respaldo para empresas</h3><ul class="checks"><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Sistemas en techos de naves, bodegas y comercios</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Diseño según tu curva de consumo y demanda</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span><b>Respaldo con baterías:</b> tu operación sigue en los apagones</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Integración con tableros, transferencias y plantas</span></li></ul></div></article>
     </div>
-
-
-    <div class="solar-gallery reveal">
-      <div class="sg-head">
-        <h3 class="sg-title">Así se ven los sistemas que instalamos</h3>
-        <span class="sg-note">Imágenes de referencia</span>
-      </div>
-      <div class="sg-grid">
-        <figure class="sg-item"><img src="assets/img/solar-casa-techo.webp" width="800" height="600" loading="lazy" decoding="async" alt="Paneles solares sobre techo de lámina en una vivienda" /><figcaption>Casa · techo de lámina</figcaption></figure>
-        <figure class="sg-item"><img src="assets/img/solar-comercial-techo.webp" width="800" height="600" loading="lazy" decoding="async" alt="Sistema solar comercial con filas de paneles en un techo plano" /><figcaption>Comercio · techo plano</figcaption></figure>
-        <figure class="sg-item"><img src="assets/img/solar-estacionamiento.webp" width="800" height="600" loading="lazy" decoding="async" alt="Estructura de paneles solares que da sombra a un estacionamiento" /><figcaption>Estacionamiento solar</figcaption></figure>
-        <figure class="sg-item"><img src="assets/img/solar-industrial-nave.webp" width="800" height="600" loading="lazy" decoding="async" alt="Planta industrial con paneles solares en el techo" /><figcaption>Industria · nave</figcaption></figure>
-        <figure class="sg-item"><img src="assets/img/respaldo-inversor-baterias.webp" width="800" height="600" loading="lazy" decoding="async" alt="Inversor híbrido junto a un rack de baterías de litio" /><figcaption>Inversor + baterías de litio</figcaption></figure>
-        <figure class="sg-item"><img src="assets/img/respaldo-baterias-gabinete.webp" width="800" height="600" loading="lazy" decoding="async" alt="Gabinete de almacenamiento de energía con baterías para empresa" /><figcaption>Gabinete de respaldo</figcaption></figure>
-      </div>
+    <div class="gallery reveal">
+      <figure><img src="assets/img/solar-estacionamiento.webp" alt="Estacionamiento solar" width="800" height="600" loading="lazy"><figcaption>Estacionamiento solar</figcaption></figure><figure><img src="assets/img/solar-comercial-techo.webp" alt="Comercio · techo plano" width="800" height="600" loading="lazy"><figcaption>Comercio · techo plano</figcaption></figure><figure><img src="assets/img/respaldo-inversor-baterias.webp" alt="Inversor + baterías de litio" width="800" height="600" loading="lazy"><figcaption>Inversor + baterías de litio</figcaption></figure><figure><img src="assets/img/respaldo-baterias-gabinete.webp" alt="Gabinete de respaldo" width="800" height="600" loading="lazy"><figcaption>Gabinete de respaldo</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1624397640148-949b1732bb0a?auto=format&fit=crop&w=1000&q=72" alt="Instalación de paneles solares en techo" width="1000" height="667" loading="lazy"><figcaption>Instalación segura</figcaption></figure>
     </div>
-
     <ol class="solar-steps reveal">
-      <li><span class="ss-n">1</span><div><strong>Analizamos tu factura</strong><small>Consumo, tarifa y horarios</small></div></li>
-      <li><span class="ss-n">2</span><div><strong>Diseño a la medida</strong><small>Paneles, inversor y estructura</small></div></li>
-      <li><span class="ss-n">3</span><div><strong>Instalación segura</strong><small>Protecciones y puesta a tierra</small></div></li>
-      <li><span class="ss-n">4</span><div><strong>Asesoría de conexión</strong><small>Interconexión con la red de la ENEE</small></div></li>
+      <li><b>1</b><div><strong>Analizamos tu factura</strong><small>Consumo, tarifa y horarios</small></div></li><li><b>2</b><div><strong>Diseño a la medida</strong><small>Paneles, inversor y estructura</small></div></li><li><b>3</b><div><strong>Instalación segura</strong><small>Protecciones y puesta a tierra</small></div></li><li><b>4</b><div><strong>Asesoría de conexión</strong><small>Interconexión con la red</small></div></li>
     </ol>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     ESTUDIOS ELÉCTRICOS
-══════════════════════════════════════════════════ -->
-<section id="estudios">
-  <div class="container">
-    <div class="repairs-grid">
-
-      <div class="reveal-left">
-        <span class="label">Estudios eléctricos</span>
-        <h2 class="section-title">Conoce el estado real de tu <span>Instalación</span></h2>
-        <p class="section-desc">Medimos, analizamos y te entregamos un informe con hallazgos y recomendaciones claras para hogares, comercios e industrias.</p>
-
-        <div class="repairs-list">
-          <div class="rep-item">
-            <div class="rep-num">01</div>
-            <div>
-              <h3 class="rep-title">Estudio de Carga y Demanda</h3>
-              <div class="rep-desc">Verificamos si tu instalación soporta la carga actual o una ampliación, equipos nuevos o aires acondicionados.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">02</div>
-            <div>
-              <h3 class="rep-title">Calidad de Energía y Factor de Potencia</h3>
-              <div class="rep-desc">Medición de voltajes, desbalances y armónicos para evitar daños en equipos y penalizaciones en la factura.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">03</div>
-            <div>
-              <h3 class="rep-title">Termografía en Tableros</h3>
-              <div class="rep-desc">Detectamos conexiones flojas y puntos calientes antes de que provoquen una falla o un incendio.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">04</div>
-            <div>
-              <h3 class="rep-title">Sistemas de Puesta a Tierra</h3>
-              <div class="rep-desc">Medición de resistencia y diagnóstico del sistema de tierra para proteger personas y equipos.</div>
-            </div>
-          </div>
-          <div class="rep-item">
-            <div class="rep-num">05</div>
-            <div>
-              <h3 class="rep-title">Levantamiento y Diagramas Unifilares</h3>
-              <div class="rep-desc">Documentamos tu instalación con planos y diagramas actualizados, base para ampliaciones o un sistema solar.</div>
-            </div>
-          </div>
-        </div>
+<section id="estudios" class="section">
+  <div class="container split split--top">
+    <div class="reveal">
+      <span class="eyebrow">Estudios eléctricos</span>
+      <h2>Conoce el estado real de <span>tu instalación</span></h2>
+      <p class="lead">Medimos, analizamos y te entregamos un informe con hallazgos y recomendaciones claras.</p>
+      <div class="studies"><div class="study"><span><svg aria-hidden="true"><use href="#ico-chart"/></svg></span><div><strong>Carga y demanda</strong><small>Saber si tu instalación soporta la carga actual o una ampliación.</small></div></div><div class="study"><span><svg aria-hidden="true"><use href="#ico-gauge"/></svg></span><div><strong>Calidad de energía y factor de potencia</strong><small>Voltajes, desbalances y armónicos para evitar daños y penalizaciones.</small></div></div><div class="study"><span><svg aria-hidden="true"><use href="#ico-thermo"/></svg></span><div><strong>Termografía en tableros</strong><small>Conexiones flojas y puntos calientes antes de que causen una falla.</small></div></div><div class="study"><span><svg aria-hidden="true"><use href="#ico-ground"/></svg></span><div><strong>Puesta a tierra</strong><small>Medición de resistencia para proteger a personas y equipos.</small></div></div><div class="study"><span><svg aria-hidden="true"><use href="#ico-doc"/></svg></span><div><strong>Planos y diagramas unifilares</strong><small>Tu instalación documentada, base para ampliaciones o un sistema solar.</small></div></div></div>
+    </div>
+    <aside class="when reveal">
+      <img src="https://images.unsplash.com/photo-1615774925655-a0e97fc85c14?auto=format&fit=crop&w=1000&q=72" alt="Técnico con equipo de protección revisando un tablero eléctrico" width="1000" height="667" loading="lazy">
+      <div class="when__body">
+        <h3>¿Cuándo necesitas un estudio?</h3>
+        <ul class="checks"><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Se disparan las protecciones o se calientan cables</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Vas a ampliar tu negocio o agregar maquinaria</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Tu factura trae cargos por bajo factor de potencia</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Antes de instalar paneles solares</span></li><li><svg aria-hidden="true"><use href="#ico-check2"/></svg><span>Equipos que fallan sin razón aparente</span></li></ul>
+        <button type="button" class="btn btn-accent" data-quote="estudio">Solicitar estudio <svg aria-hidden="true"><use href="#ico-arr"/></svg></button>
       </div>
+    </aside>
+  </div>
+</section>
 
-      <div class="repair-block reveal-right">
-        <div class="rb-icon">
-          <svg style="color:var(--sky)"><use href="#ico-chart"/></svg>
-        </div>
-        <h3 class="rb-title">¿Cuándo necesitas un estudio?</h3>
-        <div class="rb-sub">Un estudio eléctrico previene fallas costosas y te ayuda a invertir con datos, no a ciegas.</div>
-        <div class="rb-checks">
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Se disparan las protecciones o se calientan cables
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Vas a ampliar tu negocio o agregar maquinaria
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Tu factura trae cargos por bajo factor de potencia
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Antes de instalar paneles solares
-          </div>
-          <div class="rb-check">
-            <div class="rb-check-icon"><svg style="color:var(--sky)"><use href="#ico-check"/></svg></div>
-            Equipos que fallan o se dañan sin razón aparente
-          </div>
-        </div>
-        <button type="button" class="btn btn-accent" style="margin-top:28px;" data-wa data-wa-msg="¡Hola! Me interesa un estudio eléctrico para mi instalación.">
-          Solicitar Estudio
-          <svg width="14" height="14" aria-hidden="true"><use href="#ico-arr"/></svg>
-        </button>
-      </div>
-
+<section class="cta-band" style="background-image:linear-gradient(110deg,rgba(6,30,52,.94),rgba(11,53,88,.82) 55%,rgba(26,111,168,.55)),url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=72')">
+  <div class="container cta-inner reveal">
+    <div><h2>¿Tu equipo tiene problemas? <span>Llámanos hoy mismo.</span></h2><p>Cotización gratis · Respuesta rápida · Garantía incluida</p></div>
+    <div class="btn-row">
+      <a href="#cotizar" class="btn btn-accent btn-lg">Cotizar en línea</a>
+      <a href="https://wa.me/50493414288?text=%C2%A1Hola%20KLIVO%21%20Necesito%20ayuda%20con%20un%20equipo." class="btn btn-wa btn-lg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg> WhatsApp</a>
+      <a href="tel:+50493414288" class="btn btn-glass btn-lg"><svg aria-hidden="true"><use href="#ico-phone"/></svg> Llamar</a>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     CTA BAND
-══════════════════════════════════════════════════ -->
-<div id="cta-band">
+<section id="proceso" class="section section--deep">
   <div class="container">
-    <div class="cta-band-inner">
-      <div class="reveal-left">
-        <div class="ctab-title">¿Tu equipo tiene problemas?<br>Llámanos hoy mismo.</div>
-        <div class="ctab-sub">Cotización gratis · Respuesta rápida · Garantía incluida</div>
-      </div>
-      <div class="ctab-actions reveal-right">
-        <a href="#cotizar" class="btn btn-primary" style="background:var(--white); color:var(--blue);">
-          Cotizar en Línea
-          <svg width="14" height="14"><use href="#ico-arr"/></svg>
-        </a>
-        <button type="button" class="btn btn-wa" data-wa data-wa-msg="¡Hola! Necesito ayuda con mi equipo de aire acondicionado. ¿Pueden ayudarme?">
-          <svg width="16" height="16"><use href="#ico-wa"/></svg>
-          WhatsApp
-        </button>
-        <a href="tel:+50493414288" class="btn btn-ghost">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-phone"/></svg>
-          Llamar
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════════════
-     CÓMO TRABAJAMOS
-══════════════════════════════════════════════════ -->
-<section id="proceso">
-  <div class="container">
-    <div class="process-head reveal">
-      <span class="label">Cómo trabajamos</span>
-      <h2 class="section-title">Simple, claro y <span>sin sorpresas</span></h2>
-      <p class="section-desc">Sabes qué se va a hacer y cuánto cuesta antes de empezar.</p>
-    </div>
-    <ol class="process-grid">
-      <li class="proc-step reveal d1">
-        <div class="proc-icon"><svg aria-hidden="true"><use href="#ico-wa"/></svg></div>
-        <div class="proc-n">01</div>
-        <h3 class="proc-title">Nos escribes</h3>
-        <p class="proc-desc">Llena el cotizador o mándanos un WhatsApp con fotos del equipo o del área.</p>
-      </li>
-      <li class="proc-step reveal d2">
-        <div class="proc-icon"><svg aria-hidden="true"><use href="#ico-search"/></svg></div>
-        <div class="proc-n">02</div>
-        <h3 class="proc-title">Diagnóstico</h3>
-        <p class="proc-desc">Revisamos el equipo o la instalación para encontrar la causa exacta del problema.</p>
-      </li>
-      <li class="proc-step reveal d3">
-        <div class="proc-icon"><svg aria-hidden="true"><use href="#ico-price"/></svg></div>
-        <div class="proc-n">03</div>
-        <h3 class="proc-title">Presupuesto claro</h3>
-        <p class="proc-desc">Te enviamos el precio detallado. Solo trabajamos cuando tú lo apruebas.</p>
-      </li>
-      <li class="proc-step reveal d4">
-        <div class="proc-icon"><svg aria-hidden="true"><use href="#ico-shield"/></svg></div>
-        <div class="proc-n">04</div>
-        <h3 class="proc-title">Trabajo con garantía</h3>
-        <p class="proc-desc">Ejecutamos con materiales de calidad, dejamos el área limpia y respaldamos el trabajo.</p>
-      </li>
-    </ol>
+    <div class="sh sh--center sh--light reveal"><span class="eyebrow">Cómo trabajamos</span><h2>Simple, claro y <span>sin sorpresas</span></h2><p>Sabes qué se va a hacer y cuánto cuesta antes de empezar.</p></div>
+    <ol class="steps"><li class="reveal"><b>01</b><h3>Nos escribes</h3><p>Llena el cotizador o mándanos un WhatsApp con fotos del equipo o del área.</p></li><li class="reveal"><b>02</b><h3>Diagnóstico</h3><p>Revisamos el equipo o la instalación para encontrar la causa exacta.</p></li><li class="reveal"><b>03</b><h3>Presupuesto claro</h3><p>Te enviamos el precio detallado. Solo trabajamos cuando tú lo apruebas.</p></li><li class="reveal"><b>04</b><h3>Trabajo con garantía</h3><p>Materiales de calidad, área limpia y trabajo respaldado con garantía.</p></li></ol>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     PREGUNTAS FRECUENTES
-══════════════════════════════════════════════════ -->
-<section id="faq">
-  <div class="container">
-    <div class="faq-grid">
-      <div class="faq-intro reveal-left">
-        <span class="label">Preguntas frecuentes</span>
-        <h2 class="section-title">Resolvemos tus <span>dudas</span></h2>
-        <p class="section-desc">¿No encuentras tu pregunta? Escríbenos por WhatsApp y te respondemos.</p>
-        <button type="button" class="btn btn-wa" data-wa data-wa-msg="¡Hola! Tengo una consulta sobre sus servicios.">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-wa"/></svg>
-          Hacer una pregunta
-        </button>
-      </div>
-      <div class="faq-list reveal-right">
-        <details class="faq-item" open>
-          <summary>¿La cotización tiene algún costo?</summary>
-          <p>No. La cotización es gratis y sin compromiso. Llena el formulario o escríbenos por WhatsApp y te enviamos el presupuesto.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Cada cuánto debo darle mantenimiento a mi aire acondicionado?</summary>
-          <p>En Honduras, por el calor y el uso diario, recomendamos mantenimiento cada 3 a 6 meses en equipos residenciales. En negocios con uso continuo, lo ideal es cada 2 a 3 meses.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Mi aire no enfría, ¿qué puede ser?</summary>
-          <p>Las causas más comunes son filtros y serpentines sucios, falta de refrigerante por una fuga o un capacitor dañado. Con un diagnóstico identificamos la falla exacta antes de cambiar cualquier pieza.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Atienden en mi ciudad?</summary>
-          <p>Sí. Damos servicio en toda Honduras. Escríbenos con tu ubicación y coordinamos la visita.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Los trabajos tienen garantía?</summary>
-          <p>Sí. Todos nuestros trabajos tienen garantía. El alcance y el plazo se detallan en tu cotización según el tipo de servicio.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Cuánto puedo ahorrar con paneles solares?</summary>
-          <p>Depende de tu consumo, tu tarifa y el espacio disponible en el techo. Con tus últimas facturas de energía calculamos el tamaño del sistema y el ahorro estimado antes de que inviertas.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Necesito baterías para un sistema solar?</summary>
-          <p>No siempre. Un sistema conectado a la red no necesita baterías y es la opción más económica. Si quieres respaldo durante apagones o no tienes red, recomendamos un sistema híbrido o aislado con baterías.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Para qué sirve un estudio eléctrico?</summary>
-          <p>Permite saber si tu instalación soporta la carga actual o una ampliación, detectar puntos calientes y riesgos, mejorar el factor de potencia y evitar penalizaciones, y dimensionar correctamente un sistema solar o equipos nuevos.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Por qué se disparan los breakers de mi casa?</summary>
-          <p>Las causas más comunes son un circuito sobrecargado, un cortocircuito en un cable o aparato, o un breaker dañado. No lo subas repetidamente: un electricista debe medir el circuito para encontrar la falla y corregirla de forma segura.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Qué sistema de respaldo necesita mi negocio para los apagones?</summary>
-          <p>Depende de qué equipos deben seguir funcionando y por cuántas horas. Con baterías de litio e inversores híbridos se puede respaldar todo el negocio o solo los equipos críticos, y sumar paneles solares para bajar la factura. Revisamos tu consumo y te proponemos el sistema adecuado.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Qué datos necesito para cotizar?</summary>
-          <p>Para aire acondicionado: tipo de equipo, capacidad (BTU o toneladas) y una foto de la placa. Para energía solar o estudios eléctricos: tus últimas facturas de energía y fotos del techo o del tablero. Siempre tu zona.</p>
-        </details>
-      </div>
+<section id="faq" class="section">
+  <div class="container faq-grid">
+    <div class="reveal faq-side">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Resolvemos <span>tus dudas</span></h2>
+      <p class="lead">¿No encuentras tu pregunta? Escríbenos y te respondemos.</p>
+      <a class="btn btn-wa" href="https://wa.me/50493414288?text=%C2%A1Hola%20KLIVO%21%20Tengo%20una%20pregunta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg> Hacer una pregunta</a>
     </div>
+    <div class="faq-list reveal"><details class="faq-item" open><summary>¿La cotización tiene algún costo?</summary><p>No. La cotización es gratis y sin compromiso. Llena el formulario o escríbenos por WhatsApp y te enviamos el presupuesto.</p></details><details class="faq-item"><summary>¿Cada cuánto debo darle mantenimiento a mi aire acondicionado?</summary><p>En Honduras, por el calor y el uso diario, recomendamos mantenimiento cada 3 a 6 meses en equipos residenciales. En negocios con uso continuo, lo ideal es cada 2 a 3 meses.</p></details><details class="faq-item"><summary>Mi aire no enfría, ¿qué puede ser?</summary><p>Las causas más comunes son filtros y serpentines sucios, falta de refrigerante por una fuga o un capacitor dañado. Con un diagnóstico identificamos la falla exacta antes de cambiar cualquier pieza.</p></details><details class="faq-item"><summary>¿Atienden en mi ciudad?</summary><p>Sí. Damos servicio en toda Honduras. Escríbenos con tu ubicación y coordinamos la visita.</p></details><details class="faq-item"><summary>¿Los trabajos tienen garantía?</summary><p>Sí. Todos nuestros trabajos tienen garantía. El alcance y el plazo se detallan en tu cotización según el tipo de servicio.</p></details><details class="faq-item"><summary>¿Cuánto puedo ahorrar con paneles solares?</summary><p>Depende de tu consumo, tu tarifa y el espacio disponible en el techo. Con tus últimas facturas de energía calculamos el tamaño del sistema y el ahorro estimado antes de que inviertas.</p></details><details class="faq-item"><summary>¿Necesito baterías para un sistema solar?</summary><p>No siempre. Un sistema conectado a la red no necesita baterías y es la opción más económica. Si quieres respaldo durante apagones o no tienes red, recomendamos un sistema híbrido o aislado con baterías.</p></details><details class="faq-item"><summary>¿Para qué sirve un estudio eléctrico?</summary><p>Permite saber si tu instalación soporta la carga actual o una ampliación, detectar puntos calientes y riesgos, mejorar el factor de potencia y evitar penalizaciones, y dimensionar correctamente un sistema solar o equipos nuevos.</p></details><details class="faq-item"><summary>¿Qué datos necesito para cotizar?</summary><p>Para aire acondicionado: tipo de equipo, capacidad (BTU o toneladas) y una foto de la placa. Para energía solar o estudios eléctricos: tus últimas facturas de energía y fotos del techo o del tablero. Siempre tu zona.</p></details><details class="faq-item"><summary>¿Por qué se disparan los breakers de mi casa?</summary><p>Las causas más comunes son un circuito sobrecargado, un cortocircuito en un cable o aparato, o un breaker dañado. No lo subas repetidamente: un electricista debe medir el circuito para encontrar la falla y corregirla de forma segura.</p></details><details class="faq-item"><summary>¿Qué sistema de respaldo necesita mi negocio para los apagones?</summary><p>Depende de qué equipos deben seguir funcionando y por cuántas horas. Con baterías de litio e inversores híbridos se puede respaldar todo el negocio o solo los equipos críticos, y sumar paneles solares para bajar la factura. Revisamos tu consumo y te proponemos el sistema adecuado.</p></details></div>
   </div>
 </section>
 
-<!-- ══════════════════════════════════════════════════
-     CONTACTO
-══════════════════════════════════════════════════ -->
-<section id="contacto">
-  <div class="container">
-    <div class="contact-grid">
-
-      <div class="reveal-left">
-        <span class="label">Contacto</span>
-        <h2 class="section-title light">Estamos <span>Aquí</span> Para Ti</h2>
-        <p class="section-desc light">Comunícate con nosotros y te atendemos de inmediato.</p>
-
-        <div class="contact-items">
-          <div class="ci">
-            <div class="ci-icon">
-              <svg style="color:var(--sky)"><use href="#ico-phone"/></svg>
-            </div>
-            <div>
-              <div class="ci-lbl">WhatsApp / Teléfono</div>
-              <a class="ci-val" href="tel:+50493414288">+504 9341-4288</a>
-            </div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon">
-              <svg style="color:var(--sky)"><use href="#ico-mail"/></svg>
-            </div>
-            <div>
-              <div class="ci-lbl">Correo electrónico</div>
-              <a class="ci-val" href="mailto:gruposaneri@outlook.com">gruposaneri@outlook.com</a>
-            </div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon">
-              <svg style="color:var(--sky)"><use href="#ico-clock"/></svg>
-            </div>
-            <div>
-              <div class="ci-lbl">Horario de atención</div>
-              <div class="ci-val">Lunes a sábado · 7:00 AM – 6:00 PM</div>
-            </div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon">
-              <svg style="color:var(--sky)"><use href="#ico-pin"/></svg>
-            </div>
-            <div>
-              <div class="ci-lbl">Cobertura</div>
-              <div class="ci-val">Toda Honduras</div>
-            </div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon">
-              <svg style="color:var(--sky)"><use href="#ico-shield"/></svg>
-            </div>
-            <div>
-              <div class="ci-lbl">Garantía</div>
-              <div class="ci-val">Garantía en todos nuestros trabajos</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- WA block -->
-      <div class="contact-wa reveal-right">
-        <div class="cwa-icon">
-          <svg style="color:#25D366"><use href="#ico-wa"/></svg>
-        </div>
-        <div class="cwa-title">Escríbenos directamente</div>
-        <div class="cwa-sub">Nuestro equipo está disponible por WhatsApp para atenderte de forma rápida y personalizada en cualquier parte de Honduras.</div>
-        <a class="cwa-num" href="tel:+50493414288">+504 9341-4288</a>
-        <button type="button" class="btn btn-wa" data-wa data-wa-msg="¡Hola! Quiero información sobre sus servicios de aire acondicionado, electricidad y energía solar.">
-          <svg width="16" height="16"><use href="#ico-wa"/></svg>
-          Escribir por WhatsApp
-        </button>
-      </div>
-
+<section id="contacto" class="section section--ice">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contacto</span>
+      <h2>Estamos aquí <span>para ayudarte</span></h2>
+      <p class="lead">Escríbenos o llámanos y coordinamos tu visita.</p>
+      <ul class="cinfo">
+        <li><span><svg aria-hidden="true"><use href="#ico-phone"/></svg></span><div><small>WhatsApp / teléfono</small><a href="tel:+50493414288">+504 9341-4288</a></div></li>
+        <li><span><svg aria-hidden="true"><use href="#ico-mail"/></svg></span><div><small>Correo</small><a href="mailto:gruposaneri@outlook.com">gruposaneri@outlook.com</a></div></li>
+        <li><span><svg aria-hidden="true"><use href="#ico-clock"/></svg></span><div><small>Horario</small><strong>Lunes a sábado · 7:00 a. m. – 6:00 p. m.</strong></div></li>
+        <li><span><svg aria-hidden="true"><use href="#ico-pin"/></svg></span><div><small>Cobertura</small><strong>Toda Honduras</strong></div></li>
+      </ul>
+    </div>
+    <div class="wa-card reveal">
+      <span class="wa-card__ico"><svg aria-hidden="true"><use href="#ico-wa"/></svg></span>
+      <h3>La forma más rápida de cotizar</h3>
+      <p>Mándanos fotos del equipo, del tablero o tu factura de energía y te respondemos con una propuesta.</p>
+      <a class="wa-card__num" href="tel:+50493414288">+504 9341-4288</a>
+      <a class="btn btn-wa btn-lg" href="https://wa.me/50493414288?text=%C2%A1Hola%20KLIVO%21%20Quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg> Escribir por WhatsApp</a>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ══════════════════════════════════════════════════
-     FOOTER
-══════════════════════════════════════════════════ -->
 <footer>
   <div class="container">
-    <div class="foot-inner">
-      <a href="#hero" class="brand brand-foot" aria-label="KLIVO, ir al inicio">
-        <svg class="brand-mark" aria-hidden="true"><use href="#ico-logo"/></svg>
-        <span class="brand-text">
-          <span class="brand-name">KLIVO</span>
-          <span class="brand-tag">Solución &amp; Confianza</span>
-        </span>
-      </a>
-      <nav class="foot-links" aria-label="Enlaces del pie de página">
-        <a href="#servicios">Servicios</a>
-        <a href="#reparacion">Reparación</a>
-        <a href="#instalacion">Instalación</a>
-        <a href="#solar">Energía Solar</a>
-        <a href="#estudios">Estudios</a>
-        <a href="#faq">Preguntas</a>
-        <a href="#cotizar">Cotizar</a>
-      </nav>
-      <a class="foot-phone" href="https://wa.me/50493414288" target="_blank" rel="noopener">WhatsApp +504 9341-4288</a>
+    <div class="foot-grid">
+      <div>
+        <a href="#hero" class="brand brand-foot" aria-label="KLIVO, ir al inicio">
+          <svg class="brand-mark" aria-hidden="true"><use href="#ico-logo"/></svg>
+          <span class="brand-text"><span class="brand-name">KLIVO</span><span class="brand-tag">Solución &amp; Confianza</span></span>
+        </a>
+        <p class="foot-about">Aire acondicionado, electricidad y energía solar para hogares, comercios e industrias en toda Honduras.</p>
+        <p class="foot-saneri">Una marca de <a href="/">Grupo Saneri S. de R.L.</a></p>
+      </div>
+      <div><h4>Servicios</h4><ul><li><a href="#aire">Aire acondicionado</a></li><li><a href="#electricidad">Electricidad</a></li><li><a href="#solar">Energía solar</a></li><li><a href="#estudios">Estudios eléctricos</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="terminos.html">Términos</a></li></ul></div>
+      <div><h4>Contacto</h4><ul><li><a href="https://wa.me/50493414288" target="_blank" rel="noopener">WhatsApp +504 9341-4288</a></li><li><a href="tel:+50493414288">Llamar</a></li><li><a href="mailto:gruposaneri@outlook.com">gruposaneri@outlook.com</a></li><li><a href="#cotizar">Cotizar gratis</a></li></ul></div>
     </div>
     <div class="foot-copy">© <span id="year">2026</span> KLIVO · Aire acondicionado, electricidad y energía solar en toda Honduras · <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></div>
   </div>
 </footer>
 
-<!-- Floating WhatsApp button -->
-<a id="wa-float"
-   href="https://wa.me/50493414288?text=%C2%A1Hola!%20Quiero%20informaci%C3%B3n%20sobre%20sus%20servicios."
-   target="_blank"
-   rel="noopener"
-   aria-label="Escríbenos por WhatsApp"
-   title="Escríbenos por WhatsApp">
-  <svg><use href="#ico-wa"/></svg>
-</a>
+<a id="wa-float" href="https://wa.me/50493414288?text=%C2%A1Hola%21%20Quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp"><svg><use href="#ico-wa"/></svg></a>
+<nav class="mbar" aria-label="Acciones rápidas">
+  <a href="tel:+50493414288"><svg aria-hidden="true"><use href="#ico-phone"/></svg>Llamar</a>
+  <a class="mbar-wa" href="https://wa.me/50493414288?text=%C2%A1Hola%20KLIVO%21%20Quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg>WhatsApp</a>
+  <a class="mbar-cta" href="#cotizar">Cotizar</a>
+</nav>
 
 <script src="js/main.js"></script>
+<script>
+  /* Medición de clics de contacto (GA4 + Clarity) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a'); if (!a) return; var h = a.getAttribute('href') || '';
+    var ev = h.indexOf('wa.me') > -1 ? 'click_whatsapp' : h.indexOf('tel:') === 0 ? 'click_call' : h.indexOf('mailto:') === 0 ? 'click_email' : null;
+    if (!ev) return;
+    var sec = (a.closest('section,nav,footer') || {}).id || a.className || 'klivo';
+    try { if (typeof gtag === 'function') gtag('event', ev, { link_location: String(sec).slice(0, 40) }); } catch (x) {}
+    try { if (typeof clarity === 'function') clarity('event', ev); } catch (x) {}
+  }, true);
+</script>
 </body>
 </html>
